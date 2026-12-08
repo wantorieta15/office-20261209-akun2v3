@@ -1,21 +1,21 @@
-"""The Office One-Liner Open - Akun 2 v3.
+"""The Office One-Liner Open - Akun 2 v3 reviser.
 
 Writes one short office joke to entry.txt in the output directory
 chosen by MAKEFUN_OUTPUT_DIR, or /output when unset.
 
-The joke: a reply-all thread that eats itself. One employee tries to
-escape the thread, dozens more pile in doing the exact thing he asked
-them not to do, and the thread outlives them all. Staccato sentences,
-hyper-specific numbers, a quoted line of dialogue, and the reversal
-lands in the final clause.
+The joke: the "quick sync" that never ends. The boss promises
+15 minutes, the meeting runs 47, it closes by scheduling another
+meeting, and the narrator has been trapped in the loop since
+March 2023. Staccato sentences, hyper-specific numbers, quoted
+dialogue, and the reversal lands in the final clause.
 """
 
 import os
 
 ENTRY = (
-    "I replied-all to 214 people: 'Please remove me.' "
-    "47 replied-all to agree. "
-    "The thread is now 3 years old and has its own onboarding doc."
+    "Boss: 'Quick 15-minute sync.' "
+    "47 minutes later: 'Let's circle back Thursday.' "
+    "I've been circling back since March 2023."
 )
 
 
